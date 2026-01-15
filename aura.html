@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Untuk Qurrata</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        background: linear-gradient(135deg, #2b1055, #7597de);
+        font-family: 'Segoe UI', sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+        overflow: hidden;
+    }
+
+    .card {
+        background: rgba(0,0,0,0.45);
+        padding: 40px;
+        border-radius: 20px;
+        max-width: 700px;
+        box-shadow: 0 0 30px rgba(255, 182, 193, 0.4);
+        animation: fadeIn 3s ease;
+    }
+
+    h1 {
+        text-align: center;
+        font-size: 2.2em;
+        margin-bottom: 10px;
+        color: #ffd1dc;
+        text-shadow: 0 0 10px rgba(255, 182, 193, 0.8);
+    }
+
+    h2 {
+        text-align: center;
+        font-weight: normal;
+        margin-bottom: 25px;
+        font-size: 1.2em;
+        opacity: 0.9;
+    }
+
+    p {
+        line-height: 1.8;
+        font-size: 1.05em;
+        margin-bottom: 15px;
+        text-align: justify;
+    }
+
+    .quote {
+        text-align: center;
+        font-style: italic;
+        margin: 25px 0;
+        opacity: 0.9;
+    }
+
+    .signature {
+        text-align: right;
+        margin-top: 30px;
+        font-style: italic;
+        opacity: 0.8;
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(20px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+
+    /* Love animation */
+    .heart {
+        position: fixed;
+        bottom: -20px;
+        font-size: 20px;
+        color: pink;
+        animation: floatUp 8s linear infinite;
+        opacity: 0.7;
+    }
+
+    @keyframes floatUp {
+        from {
+            transform: translateY(0) scale(1);
+            opacity: 1;
+        }
+        to {
+            transform: translateY(-110vh) scale(1.5);
+            opacity: 0;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+    <source src="feast-arteri-official-lyric-video-hlclmuxv0bi_WAmGcn6z.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card">
+    <h1>QURRATA AINI ZULKIFLI</h1>
+    <h2>Selamat Datang di Dua Puluh ??</h2>
+
+    <div class="quote">
+        “Segala doa yang baik adanya,<br>
+        untukmu dan mimpi-mimpimu yang mulia.”<br>
+        — Baskara Putra
+    </div>
+
+    <p>
+        Senin, 16 Januari 2006 lahir seorang perempuan indah yang membuat
+        orang-orang di sekitarnya senang atas kehadirannya.
+        Di hari ini tepat usiamu yang ke-20 tahun,
+        semoga segala hal yang baik selalu menyertaimu.
+        Segala doa tertuju untukmu.
+    </p>
+
+    <p>
+        Ini aku yang mencintaimu tanpa pernah mengganggu,
+        menjaga tanpa pernah menyentuh,
+        dan mendoakan tanpa pernah diminta.
+    </p>
+
+    <p>
+        Jika nanti kita tak berjumpa, tak apa.
+        Setidaknya aku pernah punya cerita yang kusimpan sendirian,
+        tapi kutulis seolah kau pernah membacanya.
+    </p>
+
+    <div class="signature">
+        — Seseorang yang diam-diam selalu mendoakanmu
+    </div>
+</div>
+
+<script>
+    function createHeart() {
+        const heart = document.createElement("div");
+        heart.className = "heart";
+        heart.innerHTML = "?";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 8000);
+    }
+
+    setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>
+!!!
